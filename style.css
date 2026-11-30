@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    font-family: inter;
+}
+.menu{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+}
+.menu a{
+    text-decoration: none;
+    color: #97A1B0;
+    font-size: 12px;
+}
+.menu h1{
+    font-size: 15px;
+}
+.div1{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+.div2{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+.div3{
+    display: flex;
+    justify-content: space-around;
+}
+.div4{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+.div4 p{
+    font-weight: 700;
+}
+.div4 button{
+    border: none;
+    background-color: black;
+    color: white;
+    padding: 10px;
+}
